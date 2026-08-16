@@ -10,9 +10,16 @@ Run `cd server` then `yarn install` to install the server dependencies.
 
 # Serve
 
-Run `cd server` then `ng serve` for the Angular client. Navigate to `http://localhost:4200/`.
+Run `cd client` then `ng serve` for the Angular client. Navigate to `http://localhost:4200/`.
 
-Run `cd client` then`yarn run serve` for the REST API server.
+Run `cd server` then `yarn run serve` for the REST API server.
+
+## Breaking changes - node => 10
+
+1. ERROR - "json-server requires at least version 4 of Node, please upgrade"
+   - if your `node -v` is greater than 10, run `npm upgrade json-server`
+2. Appears that node-sass was optional on yarn install.
+   - Had to install separately - `yarn add node-sass`
 
 # Branches
 
